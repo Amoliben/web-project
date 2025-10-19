@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Web Design HTML Layout Structure</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Haramaya University</h1>
+    <p><i>Building the Basis for Development</i></p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#" onclick="changeContent('home.html')">Home</a></li>
+        <li><a href="#" onclick="changeContent('about.html')">About</a></li>
+        <li><a href="#" onclick="changeContent('services.html')">Services</a></li>
+        <li><a href="#" onclick="changeContent('contact.html')">Contact</a></li>
+    </ul>
+</nav>
+
+<section>
+    <article id="content">
+        <iframe id="dynamicContent" src="home.html"></iframe>
+    </article>
+    <aside>
+        <h2>Campuses</h2>
+        <ul>
+            <li><a href="https://www.haramaya.edu.et/">Main Campus</a></li>
+            <li><a href="https://www.haramaya.edu.et/">Harar Campus</a></li>
+            <li><a href="https://www.haramaya.edu.et/">HIT Campus</a></li>
+            <li><a href="https://www.haramaya.edu.et/">Station Campus</a></li>
+        </ul>
+    </aside>
+</section>
+
+<footer>
+    <p>&copy; 2025 Haramaya University. All rights reserved.</p>
+</footer>
+
+<script>
+    function changeContent(page) {
+        const iframe = document.getElementById('dynamicContent');
+        iframe.src = page; // Change the src attribute of the iframe
+    }
+</script>
+
+</body>
+</html>
